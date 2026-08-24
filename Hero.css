@@ -1,0 +1,9 @@
+body{
+    background-color: powderblue
+}
+ul li{
+    display: inline-block;
+    align-items: center;
+    justify-content: space-between;
+    
+}
